@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.env
+.env.*
+!.env.example
+data/public/*.pdf
+data/public/*.jsonl
+data/public/*.json
+*.zip
+data/chapter-vii/
+data/hybrid/
+data/application/
+.streamlit/secrets.toml
+
+# Local inputs, results, model assets and authoring/review outputs are not source.
+data/
+outputs/
+.impeccable/
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Reconstructed locally from approved PDFs; do not publish full source passages.
+evaluations/rag-candidates.json

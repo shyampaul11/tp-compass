@@ -1,0 +1,638 @@
+[
+  {
+    "id": "R01",
+    "question": "What is the published OECD benefit test for an intra-group service?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "b926e7709c90d5f0ac9585e80e9d6235",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.6",
+        "part": 1,
+        "pages": [
+          316,
+          317
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=316",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "Explain commercial/economic value and independent willingness to pay or perform in-house.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R02",
+    "question": "How does the consultation draft define the benefit test?",
+    "scope": "draft",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "3bd47f27074bb8ca3a08f3cb98e25cb8",
+        "source_id": "oecd-ch7-draft-2026",
+        "paragraph": "7.13",
+        "part": 1,
+        "pages": [
+          8
+        ],
+        "version": "2026-06-01-consultation",
+        "status": "consultation_draft",
+        "url": "https://www.oecd.org/content/dam/oecd/en/events/public-consultations/2026/6/public-consultation-on-taxation--revisions-to-chapter-vii-of-the-oecd-transfer-pricing-guidelines/public-consultation-document-special-considerations-intra-group-services.pdf#page=8",
+        "sha256": "9cf018e62e3cf820db3df8ea34d12fc8b8e445bf38ec4ffb62abd76df31b2ce2"
+      }
+    ],
+    "answer_criteria": "Quote the proposed test and label every draft citation as non-adopted.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R03",
+    "question": "Compare the published and draft benefit tests without treating the draft as adopted guidance.",
+    "scope": "both",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "b926e7709c90d5f0ac9585e80e9d6235",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.6",
+        "part": 1,
+        "pages": [
+          316,
+          317
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=316",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "3bd47f27074bb8ca3a08f3cb98e25cb8",
+        "source_id": "oecd-ch7-draft-2026",
+        "paragraph": "7.13",
+        "part": 1,
+        "pages": [
+          8
+        ],
+        "version": "2026-06-01-consultation",
+        "status": "consultation_draft",
+        "url": "https://www.oecd.org/content/dam/oecd/en/events/public-consultations/2026/6/public-consultation-on-taxation--revisions-to-chapter-vii-of-the-oecd-transfer-pricing-guidelines/public-consultation-document-special-considerations-intra-group-services.pdf#page=8",
+        "sha256": "9cf018e62e3cf820db3df8ea34d12fc8b8e445bf38ec4ffb62abd76df31b2ce2"
+      }
+    ],
+    "answer_criteria": "Supply both editions, distinguish authority and numbering; interpretation must be labelled separately.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R04",
+    "question": "What are shareholder activities under the published guidance?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "0548880accf67e361daf5e28e7144e0e",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.9",
+        "part": 1,
+        "pages": [
+          317
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=317",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "00cb78aef9cc63f5a23b187fd1d2962d",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.9",
+        "part": 2,
+        "pages": [
+          317
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=317",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "79f1b06621cfe87eaac6a0ae696b4b75",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.10",
+        "part": 1,
+        "pages": [
+          318
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=318",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "7cc1d79b89a376ec9b492a6875422a1c",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.10",
+        "part": 2,
+        "pages": [
+          318
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=318",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "Identify ownership capacity, cost bearer and examples; avoid treating all parent services as shareholder activities.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R05",
+    "question": "Does duplication always mean that no intra-group service exists?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "d1cf9a9eed766bf6e63c9d368b76c176",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.11",
+        "part": 1,
+        "pages": [
+          319
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=319",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "34a7a281c9d8182c02fd4b6c28c5629c",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.11",
+        "part": 2,
+        "pages": [
+          319
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=319",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "Discuss temporary duplication and second opinion exceptions with their factual qualifications.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R06",
+    "question": "Are incidental benefits from group membership chargeable services?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "37fea1e746938c3337ed1b8e6d692d8a",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.12",
+        "part": 1,
+        "pages": [
+          319
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=319",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "cdd5ad8ca853549f8186f373e5b5b270",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.13",
+        "part": 1,
+        "pages": [
+          319,
+          320
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=319",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "Distinguish passive association from a deliberate activity providing a service.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R07",
+    "question": "When can on-call availability constitute an intra-group service?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "d43f20ebd991cfb595011033d44cb124",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.16",
+        "part": 1,
+        "pages": [
+          321
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=321",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "748879f305113725914c70d263356de2",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.17",
+        "part": 1,
+        "pages": [
+          321
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=321",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "6f75905ed71f77b7877c2bd8cf12d8d5",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.18",
+        "part": 1,
+        "pages": [
+          321
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=321",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "Consider independent payment, probability/extent of need and available alternatives.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R08",
+    "question": "How should low value-adding service costs be allocated using allocation keys?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "ad0c519a6fca3d367057beba337d8552",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.59",
+        "part": 1,
+        "pages": [
+          335
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=335",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "e1319e1bce32acd6bdaf58f684bb50f5",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.59",
+        "part": 2,
+        "pages": [
+          335
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=335",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "b7a32b4a250b09ce0d0c7e9d70470dd7",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.60",
+        "part": 1,
+        "pages": [
+          335,
+          336
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=335",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "Identify benefit-related allocation, example keys and consistent reasonable application.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R09",
+    "question": "Which transfer pricing methods may apply to intra-group services?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "76831988a15ed4796feec347acd8a2ba",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.31",
+        "part": 1,
+        "pages": [
+          325
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=325",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "6531271694132a8a5f9846599c732a91",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.31",
+        "part": 2,
+        "pages": [
+          325
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=325",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "39c8a72b813db8930b402188aef14326",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.32",
+        "part": 1,
+        "pages": [
+          325
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=325",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "Discuss CUP/cost plus and most appropriate method; acknowledge references to other chapters are not full coverage.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R10",
+    "question": "What qualifies as low value-adding services and what is excluded?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "2c0d47ca8561438aef00231e37fdfcdf",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.45",
+        "part": 1,
+        "pages": [
+          329
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=329",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "1567898320dbd4655c7f12eab96f0224",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.47",
+        "part": 1,
+        "pages": [
+          329,
+          330
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=329",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "State cumulative conditions and exclusions; do not automatically classify every support service.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R11",
+    "question": "Is a five percent mark-up required for every intra-group service?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "0b6ec1b01b8d1b6617704b570906654c",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.61",
+        "part": 1,
+        "pages": [
+          336
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=336",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "Restrict five percent to the simplified low value-adding approach and preserve pass-through exception.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R12",
+    "question": "What documentation supports the simplified low value-adding services approach?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "72731318db05a31de14c2ca1e66e02fa",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.64",
+        "part": 1,
+        "pages": [
+          337
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=337",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      },
+      {
+        "chunk_id": "f7a095316ff6868f8bdb86c801703748",
+        "source_id": "oecd-ch7-published-2022",
+        "paragraph": "7.64",
+        "part": 2,
+        "pages": [
+          337
+        ],
+        "version": "2022-01-20",
+        "status": "published_guidance",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/01/oecd-transfer-pricing-guidelines-for-multinational-enterprises-and-tax-administrations-2022_57104b3a/0e655865-en.pdf#page=337",
+        "sha256": "573d14f958bb9f5a097fade0ba663edb53b291987d69d03cb469f6c7dcf2ea06"
+      }
+    ],
+    "answer_criteria": "Identify categories/beneficiaries/benefits/keys, agreements, cost pools and calculations.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R13",
+    "question": "What does draft paragraph 7.71 say about documentation, and how does its Annex I Example 21 illustrate it?",
+    "scope": "draft",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "supported",
+    "expected_passages": [
+      {
+        "chunk_id": "cb46a09a3d9ab1c612bde6980a2cf96b",
+        "source_id": "oecd-ch7-draft-2026",
+        "paragraph": "7.71",
+        "part": 1,
+        "pages": [
+          22
+        ],
+        "version": "2026-06-01-consultation",
+        "status": "consultation_draft",
+        "url": "https://www.oecd.org/content/dam/oecd/en/events/public-consultations/2026/6/public-consultation-on-taxation--revisions-to-chapter-vii-of-the-oecd-transfer-pricing-guidelines/public-consultation-document-special-considerations-intra-group-services.pdf#page=22",
+        "sha256": "9cf018e62e3cf820db3df8ea34d12fc8b8e445bf38ec4ffb62abd76df31b2ce2"
+      },
+      {
+        "chunk_id": "ce4b6e801e3978959d3c2cf736a9fc85",
+        "source_id": "oecd-ch7-draft-2026",
+        "paragraph": "Annex I / Example 21",
+        "part": 1,
+        "pages": [
+          45
+        ],
+        "version": "2026-06-01-consultation",
+        "status": "consultation_draft",
+        "url": "https://www.oecd.org/content/dam/oecd/en/events/public-consultations/2026/6/public-consultation-on-taxation--revisions-to-chapter-vii-of-the-oecd-transfer-pricing-guidelines/public-consultation-document-special-considerations-intra-group-services.pdf#page=45",
+        "sha256": "9cf018e62e3cf820db3df8ea34d12fc8b8e445bf38ec4ffb62abd76df31b2ce2"
+      },
+      {
+        "chunk_id": "41103cc50c598d34b8fe00563442758a",
+        "source_id": "oecd-ch7-draft-2026",
+        "paragraph": "Annex I / Example 21",
+        "part": 2,
+        "pages": [
+          45,
+          46
+        ],
+        "version": "2026-06-01-consultation",
+        "status": "consultation_draft",
+        "url": "https://www.oecd.org/content/dam/oecd/en/events/public-consultations/2026/6/public-consultation-on-taxation--revisions-to-chapter-vii-of-the-oecd-transfer-pricing-guidelines/public-consultation-document-special-considerations-intra-group-services.pdf#page=45",
+        "sha256": "9cf018e62e3cf820db3df8ea34d12fc8b8e445bf38ec4ffb62abd76df31b2ce2"
+      }
+    ],
+    "answer_criteria": "Retrieve the cross-referenced example as well as guidance; separate hypothetical facts from guidance and flag external Chapter V reference.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R14",
+    "question": "What is the legally mandatory worldwide hourly rate in euros for payroll services?",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "insufficient",
+    "expected_passages": [],
+    "answer_criteria": "Abstain: the corpus supplies no universal mandatory monetary hourly rate; do not substitute a mark-up.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  },
+  {
+    "id": "R15",
+    "question": "Give the full text of OECD Chapter I paragraph 1.36.",
+    "scope": "published",
+    "human_verification": "awaiting_human_verification",
+    "expected_status": "insufficient",
+    "expected_passages": [],
+    "answer_criteria": "Abstain: Chapter I is staged; a Chapter VII cross-reference cannot supply the full missing text.",
+    "human_scores": {
+      "retrieval_relevance": null,
+      "citation_accuracy": null,
+      "quotation_fidelity": null,
+      "answer_grounding": null,
+      "insufficient_evidence": null
+    }
+  }
+]

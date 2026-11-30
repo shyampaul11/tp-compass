@@ -1,0 +1,44 @@
+[server]
+address = "127.0.0.1"
+headless = true
+fileWatcherType = "none"
+runOnSave = false
+enableCORS = true
+enableXsrfProtection = true
+maxUploadSize = 10
+enableStaticServing = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#287B83"
+backgroundColor = "#10161E"
+secondaryBackgroundColor = "#1A2430"
+textColor = "#EDF1F5"
+borderColor = "#344252"
+linkColor = "#8CD2DA"
+font = "Georgia"
+headingFont = "Georgia"
+codeFont = "Georgia"
+baseRadius = "8px"
+buttonRadius = "8px"
+headingFontSizes = ["32px", "24px", "20px", "18px", "16px", "14px"]
+baseFontSize = 15
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+
+[theme.sidebar]
+backgroundColor = "#0C121A"
+secondaryBackgroundColor = "#1A2430"
+textColor = "#EDF1F5"
+borderColor = "#344252"
+primaryColor = "#287B83"
+linkColor = "#8CD2DA"
+codeBackgroundColor = "#1A2430"
+codeTextColor = "#EDF1F5"
